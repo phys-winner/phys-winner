@@ -8,6 +8,7 @@
 Игры с ПК на Android · Адаптация VR-игр · ARM32 → ARM64</p>
 
 <p>
+  <a href="#start-here">Start here / С чего начать</a> ·
   <a href="#english">English</a> ·
   <a href="#russian">Русский</a> ·
   <a href="#projects">Projects / Проекты</a> ·
@@ -16,6 +17,22 @@
 </p>
 
 </div>
+
+---
+
+<a id="start-here"></a>
+
+## Start here / С чего начать
+
+- **[The Sims 2 Legacy Collection](https://github.com/phys-winner/pc_decomp_ts2)** · [APK](https://github.com/phys-winner/pc_decomp_ts2/releases)  
+  Android ARM64 port with touch controls. / Порт на Android ARM64 с сенсорным управлением.
+- **[BioShock Classic](https://github.com/phys-winner/pc_decomp_bs1)** · [APK](https://github.com/phys-winner/pc_decomp_bs1/releases)  
+  Experimental Android ARM64 port of the original BioShock. / Экспериментальный порт оригинального BioShock на Android ARM64.
+- **[Stronghold HD, Crusader HD & Crusader Extreme HD](https://github.com/phys-winner/pc_decomp_strhld)** · [APK](https://github.com/phys-winner/pc_decomp_strhld/releases)  
+  Three editions in one Android launcher, with separate settings and saves. / Три издания в одном лаунчере для Android, с отдельными настройками и сохранениями.
+
+Each port's README lists the supported edition of the original game, required files, and installation steps.  
+В README каждого порта указаны поддерживаемое издание оригинальной игры, нужные файлы и шаги установки.
 
 ---
 
@@ -73,11 +90,15 @@ See each repository's README for setup instructions, required game files, compat
 
 ### 🎮 PC → Android / Порты с ПК на Android
 
-- [Crashday - Redline Edition](https://github.com/phys-winner/pc_decomp_cdre)
+- [BioShock Classic](https://github.com/phys-winner/pc_decomp_bs1)
+- [Crashday Redline Edition](https://github.com/phys-winner/pc_decomp_cdre)
+- [Frostpunk](https://github.com/phys-winner/pc_decomp_frstp)
 - [Heroes of Might and Magic V](https://github.com/phys-winner/pc_decomp_homm5)
 - [Mahou Shoujo Madoka Magica: Grief Syndrome](https://github.com/phys-winner/pc_decomp_gs)
-- [Stronghold Crusader](https://github.com/phys-winner/pc_decomp_strhld)
+- [Painkiller Black Edition](https://github.com/phys-winner/pc_decomp_pk)
+- [Stronghold HD, Crusader HD & Crusader Extreme HD](https://github.com/phys-winner/pc_decomp_strhld)
 - [The Closing Shift](https://github.com/phys-winner/pc_port_tcs)
+- [The Sims 2 Legacy Collection](https://github.com/phys-winner/pc_decomp_ts2)
 - [The Void](https://github.com/phys-winner/pc_decomp_void)
 - [Unreal Tournament 3](https://github.com/phys-winner/pc_decomp_ut3)
 
@@ -87,6 +108,8 @@ See each repository's README for setup instructions, required game files, compat
 - [vr-flat-the-room](https://github.com/phys-winner/vr-flat-the-room)
 
 ### ⚙️ ARM32 → ARM64 / Модификации для совместимости
+
+[ARM64 bridge archive / Архив ARM64-мостов](https://github.com/phys-winner?tab=repositories&q=arm64-bridge&type=archived)
 
 - [arm64-bridge-a7](https://github.com/phys-winner/arm64-bridge-a7)
 - [arm64-bridge-bl2](https://github.com/phys-winner/arm64-bridge-bl2)
