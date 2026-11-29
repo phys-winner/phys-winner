@@ -28,7 +28,7 @@
   Android ARM64 port with touch controls. / Порт на Android ARM64 с сенсорным управлением.
 - **[BioShock Classic](https://github.com/phys-winner/pc_decomp_bs1)** · [APK](https://github.com/phys-winner/pc_decomp_bs1/releases)  
   Experimental Android ARM64 port of the original BioShock. / Экспериментальный порт оригинального BioShock на Android ARM64.
-- **[Stronghold HD, Crusader HD & Crusader Extreme HD](https://github.com/phys-winner/pc_decomp_strhld)** · [APK](https://github.com/phys-winner/pc_decomp_strhld/releases)  
+- **[Heroes of Might and Magic V, Hammers of Fate & Tribes of the East](https://github.com/phys-winner/pc_decomp_homm5)** · [APK](https://github.com/phys-winner/pc_decomp_homm5/releases)  
   Three editions in one Android launcher, with separate settings and saves. / Три издания в одном лаунчере для Android, с отдельными настройками и сохранениями.
 
 Each port's README lists the supported edition of the original game, required files, and installation steps.  
